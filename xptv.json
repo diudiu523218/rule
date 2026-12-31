@@ -168,11 +168,5 @@
       "api": "csp_tgs_speedo",
       "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/tgs-xptv-9cdd8a.js"
     },
-    {
-      "name": "🧸 玩偶哥哥·Speedo",
-      "type": 3,
-      "api": "csp_wogg_speedo",
-      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/rockssr/Listenify/refs/heads/xptv/wogg-xptv-9cdd8a.js"
-    },
   ]
 }
